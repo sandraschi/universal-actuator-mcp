@@ -3,7 +3,7 @@
 ; (canonical: mcp-central-docs/scripts/nsis/mcp-clients.nsh).
 !define MCP_REG_NAME "universal-actuator-mcp"
 !define MCP_REG_EXE "universal-actuator-mcp-backend.exe"
-!include "mcp-clients.nsh"
+!include "${__FILEDIR__}\mcp-clients.nsh"
 !macro KillUniversalActuatorMcpFleetProcesses
   DetailPrint "Stopping universal-actuator-mcp processes..."
   ExecWait 'taskkill /F /IM universal-actuator-mcp-backend.exe /T' $0
