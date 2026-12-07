@@ -31,3 +31,7 @@ reports/
 # ...but the registry-visible assess copy IS committed
 !docs/assess-reports/
 
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
