@@ -27,7 +27,7 @@ foreach ($dir in $frontendDirs) {
         }
 
         # Operator backend port (universal-actuator-mcp-native claim); same value as backend.rs BACKEND_PORT.
-        $env:VITE_API_BASE = "http://127.0.0.1:11248"
+        $env:VITE_API_BASE = "http://127.0.0.1:11300"
         npm run build
         if ($LASTEXITCODE -ne 0) { throw "Frontend build failed" }
         Pop-Location

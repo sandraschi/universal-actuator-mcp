@@ -7,6 +7,14 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [Unreleased]
+
+### Changed
+- The installed app's backend port is now 11300 (was 11248, which belongs to yahboom-mcp-native).
+  Registered as `universal-actuator-mcp-native`. The Tauri CSP and the installer smoke test config
+  named other ports (11239/11240 and 10700) and now use 11300. Installed copies keep 11248 until a
+  new installer is built.
+
 ## [2.2.1] — 2026-10-13
 
 ### Changed

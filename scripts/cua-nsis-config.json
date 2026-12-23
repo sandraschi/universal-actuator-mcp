@@ -3,7 +3,7 @@
     "install_dir": "%LOCALAPPDATA%\\Universal Actuator MCP",
     "operator_exe": "universal-actuator-mcp-native.exe",
     "backend_process_names": ["universal-actuator-mcp-native", "universal-actuator-mcp-backend"],
-    "backend_port": 10700,
+    "backend_port": 11300,
     "health_path": "/api/v1/health",
     "diagnostics_path": "/api/v1/diagnostics",
     "feature_smoke_path": "/api/v1/system/info",

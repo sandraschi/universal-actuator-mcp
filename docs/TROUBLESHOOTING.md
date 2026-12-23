@@ -24,7 +24,7 @@ Start Ollama to get the live list.
 
 ## Tauri webview blocked
 
-`native/tauri.conf.json` CSP allows `127.0.0.1:11239` + `:11240`. Installer builds
+`native/tauri.conf.json` CSP allows the installed app's own backend, `127.0.0.1:11300`. Installer builds
 set `VITE_API_BASE` (see `native/build.ps1`); dev uses the Vite proxy.
 
 ## Biome fails on dist/

@@ -16,7 +16,7 @@ const BACKEND_NAME: &str = "universal-actuator-mcp-backend.exe";
 // Operator backend port (claimed as universal-actuator-mcp-native). Never 11240 (dev dashboard)
 // or 11239 (dev backend): the installed app and `start.ps1` must run side by side. Keep in sync
 // with native/build.ps1 (VITE_API_BASE).
-const BACKEND_PORT: u16 = 11248;
+const BACKEND_PORT: u16 = 11300;
 const BACKEND_TAG: &str = "universal-actuator-mcp-backend-x86_64-pc-windows-msvc.exe";
 const ENV_PORT: &str = "UNIVERSAL_ACTUATOR_MCP_PORT";
 const ENV_HOST: &str = "UNIVERSAL_ACTUATOR_MCP_HOST";
