@@ -15,6 +15,10 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   named other ports (11239/11240 and 10700) and now use 11300. Installed copies keep 11248 until a
   new installer is built.
 
+### Fixed
+
+- Logs page, live view: each row appears once, newest on top; bursts larger than a page arrive in full. Polling `/api/logs` with `after_id` no longer skips entries written in the same second.
+
 ## [2.2.1] — 2026-10-13
 
 ### Changed
